@@ -1,0 +1,15 @@
+05:50:12 row b108425-bf2ef179cd6d.3: batch verdict not on this runner yet, kept for a retry
+05:50:13 row b99430-e7cc7fbd0e4e.3: batch verdict not on this runner yet, kept for a retry
+05:50:25 #129315 run 46819213519.1: 2s  Tphases=pr=1 prfallback=1 end=2exit 0 skip: stale
+05:50:30 #129614 row b129614-99edc0c57f7f.3: batch verdict of 2026-12-02T00:35:05Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+05:51:05 #129623 row b129623-9b310ada2480.3: batch verdict of 2026-12-02T02:18:36Z (run 46787419733) cannot be reloaded on this runner, left to the census for a new check
+05:51:57 row b129632-c506833648dc.3: batch verdict not on this runner yet, kept for a retry
+05:52:31 #129635 run 46335548923.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 skip: stale
+05:52:43 #84321 run b84321-17e2775902dd-r1796179958.3: 8s  Tphases=pr=0 prquery=1 refs=7 end=8exit 0 
+05:52:43 #84321 run b84321-17e2775902dd-r1796179958.3: held: statement mo-4672 is flagged, no verdict yet
+05:52:44 #84545 run b84545-afc92bc13c5d-r1796179982.3: 9s  Tphases=pr=0 prquery=1 refs=8 end=9exit 0 
+05:52:44 #84545 run b84545-afc92bc13c5d-r1796179982.3: held: statement mo-71856 is flagged, no verdict yet
+05:52:52 #84705 run b84705-54bf2c4fba83-r1796188049.3: 8s  Tphases=pr=0 prquery=0 refs=8 end=8exit 0 
+05:52:52 #84705 run b84705-54bf2c4fba83-r1796188049.3: held: statement mo-324503 is flagged, no verdict yet
+05:52:56 #85856 run b85856-856d54626a18-r1796188666.3: 11s  Tphases=pr=0 refs=11 end=11exit 0 
+05:52:56 #85856 run b85856-856d54626a18-r1796188666.3: held: statement mo-49878 is flagged, no verdict yet
